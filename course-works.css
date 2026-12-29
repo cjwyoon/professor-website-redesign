@@ -1,0 +1,11 @@
+/* Added course archive styles — keeps existing course layout intact */
+.course-works { margin-top:28px; padding-top:22px; border-top:1px solid #D0D7DE; }
+.course-works h4 { font-size:15px; font-weight:700; color:#191F28; margin:0 0 16px; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.course-works h4 span { font-size:12px; font-weight:400; color:#8E959E; white-space:nowrap; }
+.course-work-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.course-work-card { display:flex; flex-direction:column; gap:9px; min-width:0; padding:18px 20px; border:1px solid #D0D7DE; border-radius:8px; background:#fff; color:#191F28; text-decoration:none; transition:background-color .2s,border-color .2s; }
+.course-work-card:hover,.course-work-card:focus-visible { background:#EEF3F9; border-color:#002C5F; }
+.course-work-card strong { font-size:14px; line-height:1.6; font-weight:600; word-break:keep-all; }
+.course-work-card .work-type { font-size:10px; color:#8E959E; letter-spacing:.08em; }
+.course-work-card .work-action { font-size:12px; color:#002C5F; margin-top:auto; }
+@media (max-width:600px) { .course-work-grid { grid-template-columns:1fr; } }
